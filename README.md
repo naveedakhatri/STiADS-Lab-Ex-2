@@ -3,7 +3,7 @@
 ## Course Information
 
 **Course Code:** MAXD5213 – Special Topics in Applied Data Science  
-**Programme:** Master of Science / Master’s Programme, Universiti Teknikal Malaysia Melaka (UTeM)  
+**Programme:** Master of Science (Data Science and Analytics) @ Universiti Teknikal Malaysia Melaka (UTeM)  
 **Semester:** Second Semester  
 **Course Type:** Elective Course  
 
