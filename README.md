@@ -46,7 +46,7 @@ It provides an interactive way to explore and compare poverty and income informa
 
 Access the deployed dashboard here:
 
-### [🇺🇸 Open US Poverty and Median Household Income Dashboard](https://stiads-lab-ex-2-naveed.streamlit.app/)
+### [Open US Poverty and Median Household Income Dashboard](https://stiads-lab-ex-2-naveed.streamlit.app/)
 
 ## Author
 
